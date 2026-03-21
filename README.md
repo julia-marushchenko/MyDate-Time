@@ -1,2 +1,2 @@
-# MyDate-Time
+# MyDateTime
 Java program to use Calendar.
